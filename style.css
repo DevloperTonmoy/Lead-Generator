@@ -18,8 +18,7 @@ input {
   margin-bottom: 10px;
 }
 
-#btn,
-#tab-btn {
+#btn {
   color: white;
   background-color: green;
   border: 2px solid green;
@@ -29,12 +28,11 @@ input {
   font-weight: bold;
   cursor: pointer;
 }
-#btn:hover,
-#tab-btn:hover {
+#btn:hover {
   color: green;
   background-color: transparent;
 }
-#del-btn {
+#tab-btn {
   color: green;
   background-color: white;
   border: 2px solid green;
@@ -44,9 +42,25 @@ input {
   font-weight: bold;
   cursor: pointer;
 }
-#del-btn:hover {
+#tab-btn:hover {
   color: white;
   background-color: green;
+}
+
+#del-btn {
+  color: white;
+  background-color: red;
+  border: 2px solid red;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#del-btn:hover {
+  color: red;
+  background-color: transparent;
 }
 
 ul {
